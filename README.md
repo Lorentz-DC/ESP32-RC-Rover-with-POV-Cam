@@ -74,7 +74,7 @@ the array values are to store the last PWM speed and direction of each motor;
 
 https://github.com/Lorentz-DC/ESP32-RC-Rover-with-POV-Cam/blob/c702659eab681ca937facb6cbbe97cdf01d75455/Robot_Car_Nov8_New_motor_control.ino#L59-L67
 
-write_Motor function: 
+Write_Motor function: 
 
 Modular individual motor control function with parameters;
 MOSFET Shoot-through protection during direction changes; 
@@ -92,12 +92,12 @@ To make up for this problem, millis() and vtaskDelay methods has to be used in t
 In contrast, the gated method writes to individual motor registers the new values only once, and only if value differences are detected, it is more effieicnt to run on the ESP32 CPU and prevents register problems, and no millis() gating or vtaskDelay is necessary, only optional.  
 
 
-motor stop block: 
+Motor stop block: 
 with the parameterized write_Motor logic in place, the motor_stop function can be easily written: 
 
 https://github.com/Lorentz-DC/ESP32-RC-Rover-with-POV-Cam/blob/c702659eab681ca937facb6cbbe97cdf01d75455/Robot_Car_Nov8_New_motor_control.ino#L265-L273
 
-motor control block: 
+Motor control block: 
 note: in the veer functions of left or right, the veer values are added as a parameter, adding into the PWM values of the the left side of motors to veer right, or vice versa.
 //note that reverse_veer_right or _left basically returns the car to its original position, while the veering curve stays the same. perhaps we should call it veer starboard or portside instead. 
 
@@ -105,6 +105,14 @@ note: in the veer functions of left or right, the veer values are added as a par
 https://github.com/Lorentz-DC/ESP32-RC-Rover-with-POV-Cam/blob/c702659eab681ca937facb6cbbe97cdf01d75455/Robot_Car_Nov8_New_motor_control.ino#L276-L366
 
 
+Stepper motor control: 
+To connect and control the two 28BYJ-48 stepper motors on the home camera, I rerouted the wires with some soldering, and connected them to the ESP32 via the ULN2003 driver modules. 
+The stepper motor library for the ESP32 is AccelStepper.h;
+
+initializing the stepper motors: 
+https://github.com/Lorentz-DC/ESP32-RC-Rover-with-POV-Cam/blob/7d8c59760a2ae098adb92119ee46485165586b32/Robot_Car_Nov8_New_motor_control.ino#L29-L47
+stepper motor controls: 
+[https://github.com/Lorentz-DC/ESP32-RC-Rover-with-POV-Cam/edit/main/Robot_Car_Nov8_New_motor_control.ino#L369C0-L409C1](https://github.com/Lorentz-DC/ESP32-RC-Rover-with-POV-Cam/blob/7d8c59760a2ae098adb92119ee46485165586b32/Robot_Car_Nov8_New_motor_control.ino#L371-L411)
 
 
 **execution layers and main loop:**
