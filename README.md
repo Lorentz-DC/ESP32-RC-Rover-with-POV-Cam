@@ -7,7 +7,7 @@ This project proved to be an invaluable learning experience introducing me to ad
 
 Full demo video1: https://youtu.be/OUavUHDPjdA
 
-Full demo video2: https://youtu.be/OUavUHDPjdA
+Full demo video2: https://youtu.be/ZSb4SH-S7HU
 
 ![Rover demo 1:](media/Robot_demo_nov17.gif)
 ![POV demo 1:](media/POV_demo1.gif)
