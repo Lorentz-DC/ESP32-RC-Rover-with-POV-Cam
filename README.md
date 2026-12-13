@@ -112,7 +112,7 @@ The stepper motor library for the ESP32 is AccelStepper.h;
 initializing the stepper motors: 
 https://github.com/Lorentz-DC/ESP32-RC-Rover-with-POV-Cam/blob/7d8c59760a2ae098adb92119ee46485165586b32/Robot_Car_Nov8_New_motor_control.ino#L29-L47
 stepper motor controls: 
-[https://github.com/Lorentz-DC/ESP32-RC-Rover-with-POV-Cam/edit/main/Robot_Car_Nov8_New_motor_control.ino#L369C0-L409C1](https://github.com/Lorentz-DC/ESP32-RC-Rover-with-POV-Cam/blob/7d8c59760a2ae098adb92119ee46485165586b32/Robot_Car_Nov8_New_motor_control.ino#L371-L411)
+https://github.com/Lorentz-DC/ESP32-RC-Rover-with-POV-Cam/blob/1bf8e2afe957b56643d0700c5cb49ce44c6167d2/Robot_Car_Nov8_New_motor_control.ino#L371-L411
 
 
 **execution layers and main loop:**
