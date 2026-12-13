@@ -24,7 +24,9 @@ Adafruit_INA219 ina219;
 #define Blue_LED_pin 27//blue LED 
 #define IR_signal_pin 35 //IR remote signal pin
 
-// Define Input pins of the Motor
+#define servo_pin 14
+
+// Define Input pins of the stepper Motor
 #define X_In1   16               
 #define X_In2   4               
 #define X_In3   2                
@@ -38,7 +40,7 @@ Adafruit_INA219 ina219;
 // 28BYJ-48 safe physical limits: ~14 RPM max = ~500 steps per second max.
 const float maxSpeedLimit = 350.0;   //32 internal steps per rotation* 64:1 gear reduction 
 
-#define servo_pin 14
+
 
 // Initialize the stepper motor with corrected internal sequence (1, 3, 2, 4)
 AccelStepper myStepperX(AccelStepper::FULL4WIRE, X_In1, X_In3, X_In2, X_In4);
